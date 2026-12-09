@@ -30,8 +30,9 @@ A running log of decisions, dead ends and what I learned. This becomes the case 
 - **Dropped (no usable feed):** It's Nice That, AIGA Eye on Design, Brand New, Civic Service Design Brief, Nava Insights. It's Nice That does have a feed, but it asks bots not to read it, and "respect the sources" was a rule from day one.
 - **Reddit thread:** checked 14 more sites from a list I found. Only Creative Boom, Motionographer and DIELINE have working feeds. Most galleries (Godly, Savee, Land-book) have none.
 - **Second list:** about 50 more sites, including agency and designer portfolios. Awwwards Sites of the Day, UX Collective and Muzli have feeds. Portfolios don't, and they rarely change, so they're better as a browse list.
+- **Decision: sites without a feed become a "Browse shelf", plus a daily spotlight.** We never fetch them. The page shows a fixed shelf of links, and each day Claude picks one shelf site with a line on why it's worth a look. This keeps the no-scraping rule and still uses sites I love. Build this into the page in step 3 and the picking step in step 5.
 - **Learned:** a feed can exist and still be dead. Checking the newest item's date matters as much as checking that the address loads.
-- **Open questions:** should the dropped sources become "manual seeds" or be cut?
+- **Open questions:** which feed candidates (Creative Boom, Motionographer, DIELINE, Awwwards, UX Collective, Muzli) make the final list?
 
 ## v2 ideas
 

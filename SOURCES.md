@@ -1,6 +1,6 @@
 # Sources (starter list)
 
-*Researched December 2026; 🔍 entries checked 2026-12-09. Status key: ✅ feed or API confirmed · ⚠️ feed works but has a catch (see note) · 🔍 still to verify · ✋ no feed found, use as a manual seed or skip.*
+*Researched December 2026; 🔍 entries checked 2026-12-09. Status key: ✅ feed or API confirmed · ⚠️ feed works but has a catch (see note) · 🔍 still to verify. Sites with no feed live on the Browse shelf below.*
 
 Cut anything that doesn't feel right. 15 good sources beat 40 okay ones.
 
@@ -13,8 +13,6 @@ These are pulled from at random each day, so there's always something.
 | The Met Collection API | Five thousand years of art and design, public-domain images (CC0) | Free API | ✅ |
 | Cooper Hewitt API | Smithsonian design museum, 215,000+ objects, color data | Free GraphQL API, no registration (rate-limited; a key removes the limit) | ✅ |
 | Library of Congress | Prints, photographs and posters (e.g. WPA posters) | Free JSON API; some images are small thumbnails | ✅ |
-| Letterform Archive Online Archive | Lettering, type and graphic design history, incl. every issue of Emigre | Browse only, no API found | ✋ |
-| Design Reviewed | Independent archive of 11,000+ graphic design artifacts | No feed found; member articles are paywalled | ✋ |
 | People's Graphic Design Archive | Crowd-sourced, diverse graphic design history | RSS: `https://peoplesgdarchive.org/rss/home` (newest items added daily) | ✅ |
 
 ## Type and graphic design (new and recent)
@@ -22,16 +20,12 @@ These are pulled from at random each day, so there's always something.
 | Source | What it is | How to pull | Status |
 |---|---|---|---|
 | Fonts In Use | Type at work in the real world | RSS: `https://fontsinuse.com/main.rss` (the old feedburner address redirects here). Staff Picks, better for curation: `https://feeds.feedburner.com/FontsInUseStaffPicks` | ✅ |
-| It's Nice That | Design and visual culture magazine | Feedburner feed `https://feeds.feedburner.com/itsnicethat/SlXC` stopped updating on 2026-10-27. The site's own feed (`/articles.atom`) asks automated tools not to fetch it, so it's out under our rules. | ✋ |
-| AIGA Eye on Design | AIGA's design publication | `/feed/` no longer responds (dead since mid-2026), and no current feed found | ✋ |
-| Brand New (UnderConsideration) | Identity and branding reviews | No feed link on the site; `/brandnew/feed/` errors | ✋ |
 
 ## Web and interface craft
 
 | Source | What it is | How to pull | Status |
 |---|---|---|---|
 | Minimal Gallery | Curated website design, running since 2013 | RSS: `https://minimal.gallery/feed/` (updated daily) | ✅ |
-| Mobbin | Real app screens and flows | Needs an account, no public feed; manual only | ✋ |
 
 ## Podcasts and talks (every podcast has an RSS feed)
 
@@ -45,28 +39,59 @@ These are pulled from at random each day, so there's always something.
 
 | Source | What it is | Status |
 |---|---|---|
-| Civic Service Design Brief | Newsletter on design in government and civic spaces | ✋ No RSS link on the beehiiv page |
-| Nava Insights | Nava's articles on government service design | ✋ No feed found on the site |
 | GOV.UK design blogs | Design in government, Public Policy Design | ✅ `https://designnotes.blog.gov.uk/feed/` (monthly-ish) and `https://publicpolicydesign.blog.gov.uk/feed/` (slow, last post June 2026) |
 | Civic Tech Field Guide | Tech for the common good | ⚠️ `https://civictech.guide/api/v1/feed.xml?kind=all` works, but it lists new directory entries (projects, orgs), not the weekly recaps |
 
-## Candidates from a Reddit thread (checked 2026-12-09, not yet chosen)
+## Candidates with feeds (checked 2026-12-09, not yet chosen)
 
 | Source | What it is | How to pull | Status |
 |---|---|---|---|
 | Creative Boom | Art, design and illustration magazine | RSS: `https://www.creativeboom.com/feed/` (daily) | ✅ |
 | Motionographer | Motion design and animation | RSS: `https://motionographer.com/feed/` (daily) | ✅ |
 | DIELINE | Packaging design | RSS: `https://thedieline.com/feed/` (daily). Some articles are for paying members, so links may hit a paywall. | ⚠️ |
-| The Brand Identity | Identity design showcase | No feed found; its newsletter's last post was August 2025 | ✋ |
-| Visual Journal, Visuelle, Creative Exchange, Artisan Global, Design Dispatch | Showcases and magazines | No feed found | ✋ |
-| SearchSystem, Godly, Savee, MaxiBestOf, Land-book | Image and website galleries | Couldn't be read by automated tools (blocked or redirected) | ✋ |
 | Awwwards Sites of the Day | One standout website a day | RSS: `https://feeds.feedburner.com/awwwards-sites-of-the-day` (daily) | ✅ |
 | UX Collective | UX and product design articles (on Medium) | RSS: `https://uxdesign.cc/feed` (daily). Mostly writing, not visuals, and some posts are behind Medium's paywall. | ⚠️ |
 | Muzli blog | Design inspiration roundups (on Medium) | RSS: `https://medium.muz.li/feed` (several a week). Lately leans toward AI and tools; some posts paywalled. | ⚠️ |
-| Academy UX blog, Inside Design (InVision), Toools, UX Tools, Nicely Done, SaaS Landing Page, Lovers Magazine | Articles, tool lists, app showcases | No feed found | ✋ |
-| Staff Design | Profiles of senior individual-contributor designers | No feed; a small, rarely updated list | ✋ |
-| Dribbble, Behance | Designer portfolios | No public feed found (Behance refused automated reading) | ✋ |
-| Agency and designer portfolio sites (Obys, Holographik, Work & Co, Fantasy, Neither Nor and others) | Studio portfolios | No feeds; they rarely change. Better as a hand-picked list to browse, or as evergreen seeds. | ✋ |
+
+## Browse shelf (no feed)
+
+Good sites with no usable feed. We never fetch these. They're used two ways:
+
+1. **The shelf:** a fixed list of links on the page, for when I want to browse myself.
+2. **Daily spotlight:** each day, Claude picks one site from this list and adds a line on why it's worth a look today. Only the name, link and Claude's line are shown, so nothing is copied from the site.
+
+| Site | What it is | Link |
+|---|---|---|
+| Letterform Archive | Lettering, type and graphic design history, incl. every issue of Emigre | https://oa.letterformarchive.org/ |
+| Design Reviewed | Archive of 11,000+ graphic design artifacts (some paywalled) | https://designreviewed.com/ |
+| It's Nice That | Design and visual culture magazine (its feed asks bots not to read it) | https://www.itsnicethat.com/ |
+| AIGA Eye on Design | AIGA's design publication | https://eyeondesign.aiga.org/ |
+| Brand New | Identity and branding reviews | https://www.underconsideration.com/brandnew/ |
+| The Brand Identity | Identity design showcase | https://the-brandidentity.com/ |
+| Visual Journal | Graphic design showcase | https://visualjournal.it/ |
+| Visuelle | Creative showcase | https://visuelle.co.uk/ |
+| SearchSystem | Graphic design image archive | https://www.searchsystem.co/ |
+| Creative Exchange | Design showcase | https://www.creativeexchange.net/ |
+| Artisan Global | Design showcase | https://www.artisanglobal.online/ |
+| Design Dispatch | Design showcase | https://www.designdispatch.site/ |
+| Godly | Web design gallery | https://godly.website |
+| MaxiBestOf | Web design gallery | https://maxibestof.one |
+| Land-book | Website gallery | https://land-book.com |
+| Savee | Visual bookmarking and inspiration | https://savee.it |
+| Motionographer Quickies | Short motion pieces | https://motionographer.com/quickie/ |
+| Mobbin | Real app screens and flows (needs an account) | https://mobbin.com/ |
+| Nicely Done | Screens and flows from real web apps | https://nicelydone.club/apps |
+| SaaS Landing Page | SaaS landing page gallery | https://saaslandingpage.com/ |
+| Dribbble | Designer community and shots | https://dribbble.com/ |
+| Behance | Creative portfolios | https://www.behance.net/ |
+| Lovers Magazine | Design magazine | https://spaces.is/loversmagazine |
+| Staff Design | Profiles of senior individual-contributor designers | https://staff.design/ |
+| Civic Service Design Brief | Newsletter on design in government | https://civicservicedesignbrief.beehiiv.com/ |
+| Nava Insights | Government service design articles | https://www.navapbc.com/insights |
+
+**Studios to study:** Obys (https://obys.agency), Holographik (https://www.holographik.co), Work & Co (https://work.co/), Fantasy (https://fantasy.co), Neither Nor (https://www.neithernor.studio/), MetaLab (https://metalab.co), Cuberto (https://cuberto.com), Basic/Dept (https://basicagency.com), ustwo (https://www.ustwo.com), Clay (https://clay.global), frog (https://www.frogdesign.com).
+
+Left off the shelf: Academy UX, Inside Design, Toools, UX Tools and Figma Resources (career and tool resources rather than visual inspiration).
 
 ## Mine
 
