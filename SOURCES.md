@@ -64,6 +64,7 @@ These are pulled from at random each day, so there's always something.
 | UX Collective | UX and product design articles (on Medium) | RSS: `https://uxdesign.cc/feed` (daily). Mostly writing, not visuals, and some posts are behind Medium's paywall. | ⚠️ |
 | Muzli blog | Design inspiration roundups (on Medium) | RSS: `https://medium.muz.li/feed` (several a week). Lately leans toward AI and tools; some posts paywalled. | ⚠️ |
 | Academy UX blog, Inside Design (InVision), Toools, UX Tools, Nicely Done, SaaS Landing Page, Lovers Magazine | Articles, tool lists, app showcases | No feed found | ✋ |
+| Staff Design | Profiles of senior individual-contributor designers | No feed; a small, rarely updated list | ✋ |
 | Dribbble, Behance | Designer portfolios | No public feed found (Behance refused automated reading) | ✋ |
 | Agency and designer portfolio sites (Obys, Holographik, Work & Co, Fantasy, Neither Nor and others) | Studio portfolios | No feeds; they rarely change. Better as a hand-picked list to browse, or as evergreen seeds. | ✋ |
 
