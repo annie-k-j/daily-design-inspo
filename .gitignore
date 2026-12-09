@@ -1,0 +1,20 @@
+# Secrets: local API tokens live here. Never commit this file.
+.env
+.env.*
+!.env.example
+
+# Operating system clutter
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Dependencies and caches (if we add a Node or Python script later)
+node_modules/
+__pycache__/
+.venv/
+
+# Logs
+*.log
