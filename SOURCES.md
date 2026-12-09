@@ -1,6 +1,6 @@
 # Sources (starter list)
 
-*Draft, researched December 2026. Status key: ✅ feed or API confirmed · 🔍 likely, verify in Claude Code · ✋ no feed found, use as a manual seed or skip.*
+*Researched December 2026; 🔍 entries checked 2026-12-09. Status key: ✅ feed or API confirmed · ⚠️ feed works but has a catch (see note) · 🔍 still to verify · ✋ no feed found, use as a manual seed or skip.*
 
 Cut anything that doesn't feel right. 15 good sources beat 40 okay ones.
 
@@ -15,40 +15,40 @@ These are pulled from at random each day, so there's always something.
 | Library of Congress | Prints, photographs and posters (e.g. WPA posters) | Free JSON API; some images are small thumbnails | ✅ |
 | Letterform Archive Online Archive | Lettering, type and graphic design history, incl. every issue of Emigre | Browse only, no API found | ✋ |
 | Design Reviewed | Independent archive of 11,000+ graphic design artifacts | No feed found; member articles are paywalled | ✋ |
-| People's Graphic Design Archive | Crowd-sourced, diverse graphic design history | Check for a feed or API | 🔍 |
+| People's Graphic Design Archive | Crowd-sourced, diverse graphic design history | RSS: `https://peoplesgdarchive.org/rss/home` (newest items added daily) | ✅ |
 
 ## Type and graphic design (new and recent)
 
 | Source | What it is | How to pull | Status |
 |---|---|---|---|
-| Fonts In Use | Type at work in the real world | RSS: `https://feeds.feedburner.com/FontsInUseAll` (there's also a Staff Picks feed, which is better for curation) | ✅ |
-| It's Nice That | Design and visual culture magazine | RSS (feedburner) | 🔍 |
-| AIGA Eye on Design | AIGA's design publication | One known feed looks stale; check the site for a current one | 🔍 |
-| Brand New (UnderConsideration) | Identity and branding reviews | Check for RSS | 🔍 |
+| Fonts In Use | Type at work in the real world | RSS: `https://fontsinuse.com/main.rss` (the old feedburner address redirects here). Staff Picks, better for curation: `https://feeds.feedburner.com/FontsInUseStaffPicks` | ✅ |
+| It's Nice That | Design and visual culture magazine | Feedburner feed `https://feeds.feedburner.com/itsnicethat/SlXC` stopped updating on 2026-10-27. The site's own feed (`/articles.atom`) asks automated tools not to fetch it, so it's out under our rules. | ✋ |
+| AIGA Eye on Design | AIGA's design publication | `/feed/` no longer responds (dead since mid-2026), and no current feed found | ✋ |
+| Brand New (UnderConsideration) | Identity and branding reviews | No feed link on the site; `/brandnew/feed/` errors | ✋ |
 
 ## Web and interface craft
 
 | Source | What it is | How to pull | Status |
 |---|---|---|---|
-| Minimal Gallery | Curated website design, running since 2013 | Weekly email digest; check for RSS | 🔍 |
+| Minimal Gallery | Curated website design, running since 2013 | RSS: `https://minimal.gallery/feed/` (updated daily) | ✅ |
 | Mobbin | Real app screens and flows | Needs an account, no public feed; manual only | ✋ |
 
 ## Podcasts and talks (every podcast has an RSS feed)
 
 | Source | What it is | Status |
 |---|---|---|
-| Dive Club | Interviews with top product designers | 🔍 (get the feed URL from any podcast app) |
-| Design Details | Craft-focused, long-running | 🔍 |
-| Design Matters (Debbie Millman) | Long-form conversations with designers and artists | 🔍 |
+| Dive Club | Interviews with top product designers | 🔍 Show is active (hosted on rss.com, new episode 2026-12-08), but the exact feed URL still needs copying from a podcast app |
+| Design Details | Craft-focused, long-running | ⚠️ `https://feeds.simplecast.com/eew_vyNL` works, but the last episode was November 2023. Fine as an archive, nothing new. |
+| Design Matters (Debbie Millman) | Long-form conversations with designers and artists | ✅ `https://feeds.acast.com/public/shows/67572f5f7205a5bc68e9792a` |
 
 ## Civic and public-service design
 
 | Source | What it is | Status |
 |---|---|---|
-| Civic Service Design Brief | Newsletter on design in government and civic spaces (beehiiv, which usually offers RSS) | 🔍 |
-| Nava Insights | Nava's articles on government service design | 🔍 |
-| GOV.UK design blogs | e.g. Public Policy Design, Design in government | 🔍 (GOV.UK blogs usually have `/feed`) |
-| Civic Tech Field Guide | Weekly recaps of tech for the common good | 🔍 |
+| Civic Service Design Brief | Newsletter on design in government and civic spaces | ✋ No RSS link on the beehiiv page |
+| Nava Insights | Nava's articles on government service design | ✋ No feed found on the site |
+| GOV.UK design blogs | Design in government, Public Policy Design | ✅ `https://designnotes.blog.gov.uk/feed/` (monthly-ish) and `https://publicpolicydesign.blog.gov.uk/feed/` (slow, last post June 2026) |
+| Civic Tech Field Guide | Tech for the common good | ⚠️ `https://civictech.guide/api/v1/feed.xml?kind=all` works, but it lists new directory entries (projects, orgs), not the weekly recaps |
 
 ## Mine
 
@@ -66,5 +66,4 @@ There's no good feed for quotes. Instead, keep a short hand-written list here of
 
 ## Notes
 
-- In your first Claude Code session, ask it to check every 🔍 and confirm the feed URLs work before building anything.
 - Respect rate limits and terms. Pull only what you need once a day, and always link back to the original.
