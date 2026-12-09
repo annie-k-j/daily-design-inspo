@@ -50,6 +50,17 @@ These are pulled from at random each day, so there's always something.
 | GOV.UK design blogs | Design in government, Public Policy Design | ✅ `https://designnotes.blog.gov.uk/feed/` (monthly-ish) and `https://publicpolicydesign.blog.gov.uk/feed/` (slow, last post June 2026) |
 | Civic Tech Field Guide | Tech for the common good | ⚠️ `https://civictech.guide/api/v1/feed.xml?kind=all` works, but it lists new directory entries (projects, orgs), not the weekly recaps |
 
+## Candidates from a Reddit thread (checked 2026-12-09, not yet chosen)
+
+| Source | What it is | How to pull | Status |
+|---|---|---|---|
+| Creative Boom | Art, design and illustration magazine | RSS: `https://www.creativeboom.com/feed/` (daily) | ✅ |
+| Motionographer | Motion design and animation | RSS: `https://motionographer.com/feed/` (daily) | ✅ |
+| DIELINE | Packaging design | RSS: `https://thedieline.com/feed/` (daily). Some articles are for paying members, so links may hit a paywall. | ⚠️ |
+| The Brand Identity | Identity design showcase | No feed found; its newsletter's last post was August 2025 | ✋ |
+| Visual Journal, Visuelle, Creative Exchange, Artisan Global, Design Dispatch | Showcases and magazines | No feed found | ✋ |
+| SearchSystem, Godly, Savee, MaxiBestOf, Land-book | Image and website galleries | Couldn't be read by automated tools (blocked or redirected) | ✋ |
+
 ## Mine
 
 | Source | What it is | How to pull | Status |
