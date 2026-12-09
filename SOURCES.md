@@ -89,6 +89,18 @@ Good sites with no usable feed. We never fetch these. They're used two ways:
 | Civic Service Design Brief | Newsletter on design in government | https://civicservicedesignbrief.beehiiv.com/ |
 | Nava Insights | Government service design articles | https://www.navapbc.com/insights |
 
+### Light daily check (checked 2026-12-09)
+
+For a few shelf sites that publish often, we could read one "latest" page once a day, only where the site's `robots.txt` (its rules for automated visitors) allows it. Nothing is built yet. Site terms of use still need a read before we turn any of these on.
+
+| Site | Allowed? | Practical? | Verdict |
+|---|---|---|---|
+| Brand New | Yes. Its rules don't block the listing page | Yes. `/brandnew/` lists posts under dated day headings, newest 2026-12-08 | ✅ Good candidate |
+| It's Nice That | Technically yes for `/articles`, but they deliberately block bots from their feeds | Dates are relative ("8 days ago") | ⚠️ Allowed by the letter, against the spirit. Keep on the shelf unless you decide otherwise |
+| Godly | Yes for general visitors, but it blocks ~40 AI bots and says `ai-train=no, use=reference` | Gallery pages, unclear | ⚠️ Our use isn't AI training, but sending its content to a model is close enough that I'd keep it on the shelf |
+| AIGA Eye on Design | Unknown: its `robots.txt` couldn't be read | Unknown | ✋ Shelf |
+| SearchSystem | Unknown: its `robots.txt` couldn't be read | Unknown | ✋ Shelf |
+
 **Studios to study:** Obys (https://obys.agency), Holographik (https://www.holographik.co), Work & Co (https://work.co/), Fantasy (https://fantasy.co), Neither Nor (https://www.neithernor.studio/), MetaLab (https://metalab.co), Cuberto (https://cuberto.com), Basic/Dept (https://basicagency.com), ustwo (https://www.ustwo.com), Clay (https://clay.global), frog (https://www.frogdesign.com).
 
 Left off the shelf: Academy UX, Inside Design, Toools, UX Tools and Figma Resources (career and tool resources rather than visual inspiration).
