@@ -33,7 +33,8 @@ A running log of decisions, dead ends and what I learned. This becomes the case 
 - **Decision: sites without a feed become a "Browse shelf", plus a daily spotlight.** We never fetch them. The page shows a fixed shelf of links, and each day Claude picks one shelf site with a line on why it's worth a look. This keeps the no-scraping rule and still uses sites I love. Build this into the page in step 3 and the picking step in step 5.
 - **Decision: allow a light daily check as a middle path.** For shelf sites whose `robots.txt` allows it, a script may read one "latest" page once a day, link back, and copy nothing beyond titles and links. Checked five sites: only Brand New is a clean fit. It's Nice That and Godly are allowed on paper but signal they don't want automated use, so they stay on the shelf.
 - **Learned:** a feed can exist and still be dead. Checking the newest item's date matters as much as checking that the address loads.
-- **Open questions:** which feed candidates (Creative Boom, Motionographer, DIELINE, Awwwards, UX Collective, Muzli) make the final list?
+- **Decision: add Creative Boom, Motionographer, DIELINE and Awwwards Sites of the Day.** UX Collective and Muzli went to the shelf: their feeds work, but they're more writing and tools than visuals.
+- **Open questions:** read Brand New's terms before turning on its daily check.
 
 ## v2 ideas
 

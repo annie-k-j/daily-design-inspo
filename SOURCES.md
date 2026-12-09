@@ -42,7 +42,7 @@ These are pulled from at random each day, so there's always something.
 | GOV.UK design blogs | Design in government, Public Policy Design | ✅ `https://designnotes.blog.gov.uk/feed/` (monthly-ish) and `https://publicpolicydesign.blog.gov.uk/feed/` (slow, last post June 2026) |
 | Civic Tech Field Guide | Tech for the common good | ⚠️ `https://civictech.guide/api/v1/feed.xml?kind=all` works, but it lists new directory entries (projects, orgs), not the weekly recaps |
 
-## Candidates with feeds (checked 2026-12-09, not yet chosen)
+## Magazines and showcases (added 2026-12-09)
 
 | Source | What it is | How to pull | Status |
 |---|---|---|---|
@@ -50,8 +50,6 @@ These are pulled from at random each day, so there's always something.
 | Motionographer | Motion design and animation | RSS: `https://motionographer.com/feed/` (daily) | ✅ |
 | DIELINE | Packaging design | RSS: `https://thedieline.com/feed/` (daily). Some articles are for paying members, so links may hit a paywall. | ⚠️ |
 | Awwwards Sites of the Day | One standout website a day | RSS: `https://feeds.feedburner.com/awwwards-sites-of-the-day` (daily) | ✅ |
-| UX Collective | UX and product design articles (on Medium) | RSS: `https://uxdesign.cc/feed` (daily). Mostly writing, not visuals, and some posts are behind Medium's paywall. | ⚠️ |
-| Muzli blog | Design inspiration roundups (on Medium) | RSS: `https://medium.muz.li/feed` (several a week). Lately leans toward AI and tools; some posts paywalled. | ⚠️ |
 
 ## Browse shelf (no feed)
 
@@ -88,6 +86,8 @@ Good sites with no usable feed. We never fetch these. They're used two ways:
 | Staff Design | Profiles of senior individual-contributor designers | https://staff.design/ |
 | Civic Service Design Brief | Newsletter on design in government | https://civicservicedesignbrief.beehiiv.com/ |
 | Nava Insights | Government service design articles | https://www.navapbc.com/insights |
+| UX Collective | UX and product design articles (has a feed, but mostly writing and partly paywalled) | https://uxdesign.cc/ |
+| Muzli | Design inspiration roundups (has a feed, but leans toward AI and tools) | https://muz.li/ |
 
 ### Light daily check (checked 2026-12-09)
 
