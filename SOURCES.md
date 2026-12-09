@@ -37,7 +37,7 @@ These are pulled from at random each day, so there's always something.
 
 | Source | What it is | Status |
 |---|---|---|
-| Dive Club | Interviews with top product designers | 🔍 Show is active (hosted on rss.com, new episode 2026-12-08), but the exact feed URL still needs copying from a podcast app |
+| Dive Club | Interviews with top product designers | ✅ `https://media.rss.com/diveclub/feed.xml` (new episodes weekly) |
 | Design Details | Craft-focused, long-running | ⚠️ `https://feeds.simplecast.com/eew_vyNL` works, but the last episode was November 2023. Fine as an archive, nothing new. |
 | Design Matters (Debbie Millman) | Long-form conversations with designers and artists | ✅ `https://feeds.acast.com/public/shows/67572f5f7205a5bc68e9792a` |
 

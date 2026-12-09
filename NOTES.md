@@ -26,10 +26,10 @@ A running log of decisions, dead ends and what I learned. This becomes the case 
 ## 2026-12-09: Checking the sources
 
 - **Built:** checked every 🔍 source in `SOURCES.md` and wrote down the real feed addresses.
-- **Works (7 feeds):** People's Graphic Design Archive, Fonts In Use (main and Staff Picks), Minimal Gallery, Design Matters, two GOV.UK design blogs. Plus Civic Tech Field Guide and Design Details with caveats.
+- **Works (8 feeds):** People's Graphic Design Archive, Fonts In Use (main and Staff Picks), Minimal Gallery, Dive Club, Design Matters, two GOV.UK design blogs. Plus Civic Tech Field Guide and Design Details with caveats.
 - **Dropped (no usable feed):** It's Nice That, AIGA Eye on Design, Brand New, Civic Service Design Brief, Nava Insights. It's Nice That does have a feed, but it asks bots not to read it, and "respect the sources" was a rule from day one.
 - **Learned:** a feed can exist and still be dead. Checking the newest item's date matters as much as checking that the address loads.
-- **Open questions:** the Dive Club feed address. Should the dropped sources become "manual seeds" or be cut?
+- **Open questions:** should the dropped sources become "manual seeds" or be cut?
 
 ## v2 ideas
 
